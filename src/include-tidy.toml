@@ -18,17 +18,22 @@
 #       along with this program.  If not, see <http://www.gnu.org/licenses/>.
 ##
 
+##
+# Include-tidy configuration file.
+# See <https://github.com/paul-j-lucas/include-tidy>
+##
+
 [config.h]
 keep = true
-ignore-as-argument = true
+ignore-path = true
 
 [stdc_thrd_macros.h]
 proxy = "stdc_threads.h"
 
 [stdc_threads.h]
 proxy = [
-    "pthread.h",
-    "threads.h"
+  "pthread.h",
+  "threads.h"
 ]
 
-# vim:se et sw=4 ts=4:
+# vim:se et sw=2 ts=2:

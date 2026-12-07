@@ -25,8 +25,10 @@
 
 // standard
 #include <errno.h>
+#include <pthread.h>
 #include <stdint.h>                     /* for intptr_t */
 #include <stdlib.h>
+#include <time.h>
 
 /**
  * Data passed from thrd_create() to pthread_start_fn_thunk().
