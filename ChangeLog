@@ -1,3 +1,9 @@
+2026-12-07  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
+
+   * src/Makefile.am, include-tidy.toml, stdc_threads.c: Updated for
+     include-tidy 4.0.
+   * configure.ac: Suppressed C23.
+
 2026-11-18  Paul J. Lucas <7366785+paul-j-lucas@users.noreply.github.com>
 
    * symbol-tidy.toml: Updated.
